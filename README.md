@@ -6,9 +6,9 @@ Gurugram, Haryana, India
 
 ---
 ### Professional Summary
-Results-driven Full Stack Developer with over 3+ years of experience building full stack applications. Proficient in managing **dual-stack environments**, leveraging **PHP** for robust legacy systems while architecting modern **Node.js/React** solutions. Specialized in **Event-Driven Architectures**, performance optimization, and reliable bidirectional APIs with focus on cross-platform integration.
+Results-driven Full Stack Developer with over 3 years of experience building full stack applications. Proficient in managing **dual-stack environments**, leveraging **PHP** for robust legacy systems while architecting modern **Node.js/React** solutions. Specialized in **Event-Driven Architectures**, performance optimization, and reliable bidirectional APIs with focus on cross-platform integration.
 #### Technical Skills
-- **Backend:** Node.js, Express.js, Typescript, Socket.io, Redis, Core PHP, Laravel, CodeIgniter.
+- **Backend:** Node.js, Express.js, TypeScript, Socket.IO, Redis, Core PHP, Laravel, CodeIgniter.
 - **Frontend:** React.js, Tailwind CSS, JavaScript (ES6+), HTML5/CSS3.
 - **Databases:** MySQL, MSSQL, Elasticsearch (NoSQL)
 - **DevOps & Tools:** PM2, Git, Linux (Ubuntu/Debian), IIS, Apache.
@@ -19,7 +19,7 @@ Results-driven Full Stack Developer with over 3+ years of experience building fu
 ##### Full Stack Developer | Genmak Info India Limited 
 _Gurugram, Haryana | September 2024 – Present_
 
-- **Architected a Scalable Real-Time Messaging Engine:** Engineered a **Node.js** and **Socket.io** backend supporting thousands of concurrent connections. Implemented a custom event-synchronization layer and **multi-stage ACK flow** to guarantee 100% message delivery for offline users and low-bandwidth environments.
+- **Architected a Scalable Real-Time Messaging Engine:** Engineered a **Node.js** and **Socket.IO** backend supporting thousands of concurrent connections with clustered instances managed via **PM2** communicating over **Redis pub/sub**. Implemented a custom event-synchronization layer and **multi-stage ACK flow** to guarantee 100% message delivery for offline users and low-bandwidth environments.
 - **Cross-Functional Technical Collaboration:** Partnered with **IoT developers** to design data-exchange protocols for hardware integration and collaborated with **mobile/frontend teams** to ensure seamless state management for real-time chat features.
 - **Modernization Leadership:** Pioneered the organization’s shift to a JavaScript-first stack; introduced React.js for administrative monitoring dashboards and deployed the first enterprise Node.js services using **PM2** for high availability.
 - **Performance Engineering:** Optimized legacy system response times by **80%** through the implementation of asynchronous task queues and lazy-loading strategies for media assets.
