@@ -35,5 +35,5 @@ _Gurugram, Haryana | October 2023 – September 2024_
 **Build a Modern Computer from First Principles (Nand to Tetris):** _Hebrew University of Jerusalem, Israel_ (2025). [link](https://github.com/divyanshu9821/nand2tetris)
 - Covered logic gates, ALU design, Assemblers, Virtual Machines, and High-Level Compilers.
 ### Education
-**Bachelor of Technology, Computer Science and Engineering** ( First Division )  
+**Bachelor of Technology, Computer Science and Engineering**
 _Maharishi Dayanand University, Rohtak | 2019 –2023_
