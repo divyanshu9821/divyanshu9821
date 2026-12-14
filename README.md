@@ -6,7 +6,7 @@ Gurugram, Haryana, India
 
 ---
 ### Professional Summary
-Results-driven Full Stack Developer with over 3+ years of experience building full stack applications. Proficient in managing **dual-stack environments**, leveraging **Core PHP/Laravel** for robust legacy systems while architecting modern **Node.js/React** solutions. Specialized in **Event-Driven Architectures**, performance optimization, and reliable messaging layers with a focus on cross-platform integration.
+Results-driven Full Stack Developer with over 3+ years of experience building full stack applications. Proficient in managing **dual-stack environments**, leveraging **PHP** for robust legacy systems while architecting modern **Node.js/React** solutions. Specialized in **Event-Driven Architectures**, performance optimization, and reliable bidirectional APIs with focus on cross-platform integration.
 #### Technical Skills
 - **Backend:** Node.js, Express.js, Typescript, Socket.io, Redis, Core PHP, Laravel, CodeIgniter.
 - **Frontend:** React.js, Tailwind CSS, JavaScript (ES6+), HTML5/CSS3.
