@@ -1,6 +1,6 @@
 # Divyanshu Singhal
 
-**Backend & Real-Time Systems Engineer | Node.js, TypeScript, Distributed Messaging, WebRTC**  
+**Backend & Real-Time Systems Engineer**  
 Gurugram, Haryana, India  
 [singhaldivyanshu2001@gmail.com](mailto:singhaldivyanshu2001@gmail.com) | [LinkedIn](https://linkedin.com/in/divyanshu-singhal) | [GitHub](https://github.com/divyanshu9821) | [CodeChef](https://www.codechef.com/users/divyanshu_9821)
 
