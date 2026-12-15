@@ -42,6 +42,9 @@ Backend-focused Full Stack Engineer with 3+ years of experience building low-lat
 
 ### Engineering Projects & Systems Foundations
 
+- **Signal Protocol Architecture Study (E2EE)**
+  - Analyzed end-to-end encrypted messaging architecture at the protocol level, focusing on asynchronous session establishment via Extended Triple Diffie-Hellman (X3DH) using Identity, Signed PreKeys, and One-Time PreKeys.
+  - Studied the Double Ratchet algorithm combining symmetric-key KDF chains with Diffie-Hellman ratcheting to guarantee Forward Secrecy and Post-Compromise Security for distributed chat systems.
 - **Modern Computer from First Principles (Nand to Tetris)** — [GitHub](https://github.com/divyanshu9821/nand2tetris)  
   Built a simulated 16-bit computer stack from elementary NAND gates up to an ALU, CPU, two-pass Assembler, stack-based Virtual Machine, and a Jack-to-VM Compiler.
 
